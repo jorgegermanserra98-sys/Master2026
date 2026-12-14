@@ -1,0 +1,9 @@
+pc9
+cytm
+
+12040 bax 
+
+if(numero de la reacionn==41 && bax < 12040){
+
+}
+

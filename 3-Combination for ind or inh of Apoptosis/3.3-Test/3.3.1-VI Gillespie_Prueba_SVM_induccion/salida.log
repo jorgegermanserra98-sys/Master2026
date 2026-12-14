@@ -1,0 +1,59 @@
+nohup: ignoring input
+Iniciando análisis de sensibilidad individual (con reanudación)...
+Valores de R: 1000 | Repeticiones por valor: 10 | Total por molécula: 10000
+-------------------------------------------------------
+MOLÉCULA YA COMPLETA, SE SALTA: ProC8 (10000/10000)
+-------------------------------------------------------
+MOLÉCULA YA COMPLETA, SE SALTA: Bid (10000/10000)
+-------------------------------------------------------
+MOLÉCULA YA COMPLETA, SE SALTA: tBid (10000/10000)
+-------------------------------------------------------
+MOLÉCULA YA COMPLETA, SE SALTA: ProC3 (10000/10000)
+-------------------------------------------------------
+PROCESANDO MOLÉCULA: Bax (Índice 12)
+-------------------------------------------------------
+Finalizado: Bax (1399 lanzadas, 8601 ya existían)
+-------------------------------------------------------
+PROCESANDO MOLÉCULA: Bcl2 (Índice 16)
+-------------------------------------------------------
+Progreso Bcl2: 5000 lanzadas / 0 saltadas (ya existían)
+Progreso Bcl2: 10000 lanzadas / 0 saltadas (ya existían)
+Finalizado: Bcl2 (10000 lanzadas, 0 ya existían)
+-------------------------------------------------------
+PROCESANDO MOLÉCULA: Apaf (Índice 20)
+-------------------------------------------------------
+Progreso Apaf: 5000 lanzadas / 0 saltadas (ya existían)
+Progreso Apaf: 10000 lanzadas / 0 saltadas (ya existían)
+Finalizado: Apaf (10000 lanzadas, 0 ya existían)
+-------------------------------------------------------
+PROCESANDO MOLÉCULA: ProC9 (Índice 22)
+-------------------------------------------------------
+Progreso ProC9: 5000 lanzadas / 0 saltadas (ya existían)
+Progreso ProC9: 10000 lanzadas / 0 saltadas (ya existían)
+Finalizado: ProC9 (10000 lanzadas, 0 ya existían)
+-------------------------------------------------------
+PROCESANDO MOLÉCULA: XIAP (Índice 27)
+-------------------------------------------------------
+Progreso XIAP: 5000 lanzadas / 0 saltadas (ya existían)
+Progreso XIAP: 10000 lanzadas / 0 saltadas (ya existían)
+Finalizado: XIAP (10000 lanzadas, 0 ya existían)
+-------------------------------------------------------
+PROCESANDO MOLÉCULA: CytCm (Índice 34)
+-------------------------------------------------------
+Progreso CytCm: 5000 lanzadas / 0 saltadas (ya existían)
+Progreso CytCm: 10000 lanzadas / 0 saltadas (ya existían)
+Finalizado: CytCm (10000 lanzadas, 0 ya existían)
+-------------------------------------------------------
+PROCESANDO MOLÉCULA: Smacm (Índice 35)
+-------------------------------------------------------
+Progreso Smacm: 5000 lanzadas / 0 saltadas (ya existían)
+Progreso Smacm: 10000 lanzadas / 0 saltadas (ya existían)
+Finalizado: Smacm (10000 lanzadas, 0 ya existían)
+-------------------------------------------------------
+PROCESANDO MOLÉCULA: ProC6 (Índice 36)
+-------------------------------------------------------
+Progreso ProC6: 5000 lanzadas / 0 saltadas (ya existían)
+Progreso ProC6: 10000 lanzadas / 0 saltadas (ya existían)
+Finalizado: ProC6 (10000 lanzadas, 0 ya existían)
+-------------------------------------------------------
+¡Análisis completo! Todas las moléculas han sido procesadas.

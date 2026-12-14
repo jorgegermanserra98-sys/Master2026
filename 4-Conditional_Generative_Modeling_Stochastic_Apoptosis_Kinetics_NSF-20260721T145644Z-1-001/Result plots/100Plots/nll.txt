@@ -1,0 +1,1 @@
+Negative Log-Likelihood (NLL) = -31.0363

@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1670439994 source:c:\users\dr\desktop\investigacion 5 año\todas las simulaciones de la tesis\via intrinseca\main.cpp
+	<iostream>
+	<cmath>
+	<math.h>
+	<time.h>
+	<stdlib.h>
+	<fstream>
+
+1762982295 source:d:\maestria\simulation\simulacion 26-10-25\original code\via intrinseca 2.0\main.cpp
+	<iostream>
+	<cmath>
+	<cstdlib>
+	<ctime>
+	<fstream>
+
